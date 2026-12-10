@@ -23,7 +23,7 @@
     MakeCodeToolbar,
     MakeCodeShareModal,
     type MakeCodeLabels,
-  } from '@calliope-edu/mini-connection-widget/makecode';
+  } from '@calliope-edu/ui/makecode';
   import {
     flashCalliope,
     setConnectionUiActive,
@@ -51,7 +51,7 @@
 
   // The shared toolbar and share modal carry their own German defaults; passing
   // the strings from here puts them in this app's catalog so they follow the
-  // language switcher instead of the widget's.
+  // language switcher instead of calliope-ui's.
   const makeCodeLabels = $derived<Partial<MakeCodeLabels>>({
     programmingMode: 'Programmiermodus',
     modeBlocks: 'Blöcke',
@@ -313,20 +313,5 @@
     padding: 0;
     display: flex;
     flex-direction: column;
-
-    /* The shared toolbar defaults to campus's dark bar; these map it onto the
-       light surface the rest of Teachable uses. */
-    --mkc-toolbar-bg: #f3f4f6;
-    --mkc-toolbar-border: #e5e7eb;
-    --mkc-mode-group-bg: #ffffff;
-    --mkc-mode-fg: #4b5563;
-    --mkc-mode-hover-bg: rgba(0, 0, 0, 0.06);
-    --mkc-mode-active-bg: #111827;
-    --mkc-mode-active-fg: #ffffff;
-    --mkc-button-bg: #ffffff;
-    --mkc-button-fg: #374151;
-    --mkc-button-border: #d1d5db;
-    --mkc-button-hover-bg: #f9fafb;
-    --mkc-button-hover-border: #9ca3af;
   }
 </style>

@@ -86,6 +86,7 @@ export default defineConfig(({ command }) => {
 							'@calliope-edu/ui/tokens.css': _uiSrc + '/tokens/tokens.css',
 							'@calliope-edu/ui/tokens.scss': _uiSrc + '/tokens/tokens.scss',
 							'@calliope-edu/ui/styles.css': _uiSrc + '/styles/styles.css',
+							'@calliope-edu/ui/makecode': _uiSrc + '/makecode/index.ts',
 							'@calliope-edu/ui': _uiSrc + '/index.ts'
 						}
 					: {})
@@ -101,7 +102,8 @@ export default defineConfig(({ command }) => {
 				'@calliope-edu/mini-connection-widget',
 				'@calliope-edu/mini-connection-widget/makecode',
 				// Ships .svelte source too (package `exports` point at src/lib).
-				'@calliope-edu/ui'
+				'@calliope-edu/ui',
+				'@calliope-edu/ui/makecode'
 			],
 			// Excluding the widget means Vite never crawls its imports, so its
 			// transitive deps go un-prebundled too. `nrf-intel-hex` (imported as
