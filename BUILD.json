@@ -1,8 +1,8 @@
 {
   "channel": "dev",
   "version": "calliope-main",
-  "commit": "1d6bba4d3fcba1c6f840c4a117310b93e1a76376",
-  "builtAt": "2026-12-10T11:42:12Z",
+  "commit": "6c8bdbfa690aa4baa379f781a5fb86854a6dbc68",
+  "builtAt": "2026-12-10T20:49:23Z",
   "ui": {
     "tag": "",
     "commit": "57618fac83f4cb2761ac8399e52115c13f7d05dc"
