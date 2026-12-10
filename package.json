@@ -64,8 +64,8 @@
 		"wuchale": "^0.25.7"
 	},
 	"dependencies": {
-		"@calliope-edu/mini-connection-widget": "github:calliope-edu/mini-connection-widget#47e0c1b2d4106c679d1fa7233d0fa1bc9f205a1a",
-		"@calliope-edu/ui": "github:calliope-edu/calliope-ui#6faa0c1f67978a2bdfe0d744f284f67c594fcc57",
+		"@calliope-edu/mini-connection-widget": "github:calliope-edu/mini-connection-widget#554c7aab1f82cbf3b376ecaa0e6afb9b2bb1f1ef",
+		"@calliope-edu/ui": "github:calliope-edu/calliope-ui#cddc617f2d8d96e1fbb6890fac26601af9db2b6f",
 		"@capacitor-community/bluetooth-le": "^7.3.0",
 		"@capacitor/core": "^7.4.4",
 		"@capacitor/filesystem": "^7.1.6",
