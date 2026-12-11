@@ -2,10 +2,10 @@
   "channel": "live",
   "version": "v1.0.1",
   "commit": "8b0e0bc2072d8378f8ea31327a2971a967f4ee7a",
-  "builtAt": "2026-12-10T21:48:01Z",
+  "builtAt": "2026-12-11T20:07:07Z",
   "ui": {
-    "tag": "v0.2.0",
-    "commit": "cddc617f2d8d96e1fbb6890fac26601af9db2b6f"
+    "tag": "v0.2.1",
+    "commit": "52ff440cf66931246e27cede27f950d10bb4a864"
   },
   "widget": {
     "tag": "v0.3.0",
