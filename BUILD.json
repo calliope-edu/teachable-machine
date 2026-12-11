@@ -1,8 +1,8 @@
 {
   "channel": "live",
-  "version": "v1.0.1",
-  "commit": "8b0e0bc2072d8378f8ea31327a2971a967f4ee7a",
-  "builtAt": "2026-12-11T20:07:07Z",
+  "version": "v1.0.2",
+  "commit": "b68c25ee7cd16957cdda0fe8176b3a2497431203",
+  "builtAt": "2026-12-11T20:33:41Z",
   "ui": {
     "tag": "v0.2.1",
     "commit": "52ff440cf66931246e27cede27f950d10bb4a864"
