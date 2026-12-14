@@ -37,3 +37,10 @@ the calliope-dev superrepo as `editors/teachable`, next to `lib/calliope-ui` and
   `pnpm lint` over the whole repo): the owner verifies manually. Targeted checks
   are fine.
 - Code, comments, commit messages and docs are in English.
+
+## Demo pages
+
+- Demo pages use the shared Calliope demo design from calliope-campus's
+  `.obeya/` (`theme.css`, `fonts/`, `calliope-mark.svg`; main checkout at
+  `D:\GIT\calliope-dev\editors\calliope-campus\.obeya\`) instead of a design of
+  their own.
