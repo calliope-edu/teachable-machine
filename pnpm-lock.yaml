@@ -4,45 +4,25 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-patchedDependencies:
-  '@microbit/microbit-connection@1.0.0-beta.1':
-    hash: 93b1318c660131471ae96f5a74877b6216f54995c9d843f26aeb5ed231bb5da9
-    path: patches/@microbit__microbit-connection@1.0.0-beta.1.patch
-
 importers:
 
   .:
     dependencies:
       '@calliope-edu/mini-connection-widget':
-        specifier: github:calliope-edu/mini-connection-widget#554c7aab1f82cbf3b376ecaa0e6afb9b2bb1f1ef
-        version: https://codeload.github.com/calliope-edu/mini-connection-widget/tar.gz/554c7aab1f82cbf3b376ecaa0e6afb9b2bb1f1ef(1ccf469ac3ab2dae79982fc27befbaf0)
+        specifier: github:calliope-edu/mini-connection-widget#66b7e4ba715cb3b2cb1bb827bc49c6c516bd571f
+        version: https://codeload.github.com/calliope-edu/mini-connection-widget/tar.gz/66b7e4ba715cb3b2cb1bb827bc49c6c516bd571f(@calliope-edu/ui@https://codeload.github.com/calliope-edu/calliope-ui/tar.gz/cddc617f2d8d96e1fbb6890fac26601af9db2b6f(@internationalized/date@3.12.4)(@microbit/makecode-embed@0.6.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@6.2.4(svelte@5.56.9(@typescript-eslint/types@8.67.0))(vite@7.3.6(@types/node@22.20.1)(sass@1.102.0)))(svelte@5.56.9(@typescript-eslint/types@8.67.0))(typescript@5.9.3)(vite@7.3.6(@types/node@22.20.1)(sass@1.102.0)))(svelte@5.56.9(@typescript-eslint/types@8.67.0)))(@microbit/makecode-embed@0.6.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(svelte@5.56.9(@typescript-eslint/types@8.67.0))(tslib@2.8.1)
       '@calliope-edu/ui':
         specifier: github:calliope-edu/calliope-ui#cddc617f2d8d96e1fbb6890fac26601af9db2b6f
         version: https://codeload.github.com/calliope-edu/calliope-ui/tar.gz/cddc617f2d8d96e1fbb6890fac26601af9db2b6f(@internationalized/date@3.12.4)(@microbit/makecode-embed@0.6.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@6.2.4(svelte@5.56.9(@typescript-eslint/types@8.67.0))(vite@7.3.6(@types/node@22.20.1)(sass@1.102.0)))(svelte@5.56.9(@typescript-eslint/types@8.67.0))(typescript@5.9.3)(vite@7.3.6(@types/node@22.20.1)(sass@1.102.0)))(svelte@5.56.9(@typescript-eslint/types@8.67.0))
-      '@capacitor-community/bluetooth-le':
-        specifier: ^7.3.0
-        version: 7.3.2(@capacitor/core@7.6.8)
-      '@capacitor/core':
-        specifier: ^7.4.4
-        version: 7.6.8
-      '@capacitor/filesystem':
-        specifier: ^7.1.6
-        version: 7.1.8(@capacitor/core@7.6.8)
       '@fontsource-variable/roboto':
         specifier: ^5.3.0
         version: 5.3.0
       '@fontsource-variable/roboto-condensed':
         specifier: ^5.3.0
         version: 5.3.0
-      '@microbit/capacitor-community-nordic-dfu':
-        specifier: v7.0.0-microbit.4
-        version: 7.0.0-microbit.4(@capacitor/core@7.6.8)
       '@microbit/makecode-embed':
         specifier: ^0.6.0
         version: 0.6.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
-      '@microbit/microbit-connection':
-        specifier: 1.0.0-beta.1
-        version: 1.0.0-beta.1(patch_hash=93b1318c660131471ae96f5a74877b6216f54995c9d843f26aeb5ed231bb5da9)(@capacitor-community/bluetooth-le@7.3.2(@capacitor/core@7.6.8))(@capacitor/core@7.6.8)(@capacitor/filesystem@7.1.8(@capacitor/core@7.6.8))(@microbit/capacitor-community-nordic-dfu@7.0.0-microbit.4(@capacitor/core@7.6.8))(tslib@2.8.1)
       '@tensorflow-models/mobilenet':
         specifier: ^2.1.0
         version: 2.1.1(@tensorflow/tfjs-converter@4.22.0(@tensorflow/tfjs-core@4.22.0))(@tensorflow/tfjs-core@4.22.0)
@@ -212,13 +192,12 @@ packages:
   '@blazediff/core@1.9.1':
     resolution: {integrity: sha512-ehg3jIkYKulZh+8om/O25vkvSsXXwC+skXmyA87FFx6A/45eqOkZsBltMw/TVteb0mloiGT8oGRTcjRAz66zaA==}
 
-  '@calliope-edu/mini-connection-widget@https://codeload.github.com/calliope-edu/mini-connection-widget/tar.gz/554c7aab1f82cbf3b376ecaa0e6afb9b2bb1f1ef':
-    resolution: {tarball: https://codeload.github.com/calliope-edu/mini-connection-widget/tar.gz/554c7aab1f82cbf3b376ecaa0e6afb9b2bb1f1ef}
+  '@calliope-edu/mini-connection-widget@https://codeload.github.com/calliope-edu/mini-connection-widget/tar.gz/66b7e4ba715cb3b2cb1bb827bc49c6c516bd571f':
+    resolution: {tarball: https://codeload.github.com/calliope-edu/mini-connection-widget/tar.gz/66b7e4ba715cb3b2cb1bb827bc49c6c516bd571f}
     version: 0.3.0
     peerDependencies:
       '@calliope-edu/ui': '>=0.1.0 <1.0.0'
       '@microbit/makecode-embed': '*'
-      '@microbit/microbit-connection': 1.0.0-beta.1
       svelte: ^5.0.0
     peerDependenciesMeta:
       '@calliope-edu/ui':
@@ -239,18 +218,18 @@ packages:
       '@microbit/makecode-embed':
         optional: true
 
-  '@capacitor-community/bluetooth-le@7.3.2':
-    resolution: {integrity: sha512-7dgtglFXGmyS849XtIZ62iA997aE3yqNsq7XsC8yjR8dqe/agh852+nW1Zk/8QlG58dPu/K5fxVzlWZvZFb80g==}
+  '@capacitor-community/bluetooth-le@8.4.0':
+    resolution: {integrity: sha512-3LL3BlEdPsImgL+Ttmr4meZ5rNwjPZsdhaebhQJ1xzqsQURoD7OrW/LGuEvwgyhxqaT+ogIQMpkH7VU3ivBeLg==}
     peerDependencies:
-      '@capacitor/core': '>=7.0.0'
+      '@capacitor/core': '>=8.0.0'
 
-  '@capacitor/core@7.6.8':
-    resolution: {integrity: sha512-x1xfxvNcTSnj6OoYaAB0n0a0HRvi5f2YjcVnMLxpMhbHDgGDAzzN9z8cnPCYV+SKTvqGF1hezHm82Op32XaAGg==}
+  '@capacitor/core@8.7.1':
+    resolution: {integrity: sha512-ysrJo4CG4ympkKotvSWLR1y/mDdJArUcIApVQcULGHWAc06fWwXK66kSFght9q/6Nmcdfr8yTzVn/tu2U9iMZQ==}
 
-  '@capacitor/filesystem@7.1.8':
-    resolution: {integrity: sha512-Qpw/2SE4/CzqAUvGgSM9hw/uXQ5qoOaF4wxbToXwpAaKPS+tzletS1h5ti3jjLmGcqizTs2sEXMtcsARW/Ceew==}
+  '@capacitor/filesystem@8.1.6':
+    resolution: {integrity: sha512-gDSaxJB85Q4Iy0Ot4Qd/i8bCFK+qkT6RDQdr1Mv51UgWvHJQHXw+kzGP8wniBklakOor4Gh/6r4rEEFd0U+6Ww==}
     peerDependencies:
-      '@capacitor/core': '>=7.0.0'
+      '@capacitor/core': '>=8.0.0'
 
   '@capacitor/synapse@1.0.4':
     resolution: {integrity: sha512-/C1FUo8/OkKuAT4nCIu/34ny9siNHr9qtFezu4kxm6GY1wNFxrCFWjfYx5C1tUhVGz3fxBABegupkpjXvjCHrw==}
@@ -581,11 +560,11 @@ packages:
   '@mediapipe/pose@0.5.1675469404':
     resolution: {integrity: sha512-DFZsNWTsSphRIZppnUCuunzBiHP2FdJXR9ehc7mMi4KG+oPaOH0Em3d6kr7Py+TSyTXC1doH88KcF28k2sBxsQ==}
 
-  '@microbit/capacitor-community-nordic-dfu@7.0.0-microbit.4':
-    resolution: {integrity: sha512-ffCmbAqvBrd6kSyNu80wh51LlBfoy3UbWsMUjnPHYlTKh/tthi5efDbuRBJUfT2E/4ZznrAPN2wuwLMBcah/CA==}
-    engines: {node: '>=20.0.0'}
+  '@microbit/capacitor-community-nordic-dfu@8.0.0-microbit.3':
+    resolution: {integrity: sha512-QX0R9NZ0VZeJJcoFOpy1Ee2B996zoor7/NxN3aeD461m42EdZNXSnVoNP2q7bt3xrjTLjLocsPCD2p1cQtd1eA==}
+    engines: {node: '>=22.0.0'}
     peerDependencies:
-      '@capacitor/core': ^7.0.0
+      '@capacitor/core': '>=8.0.0'
 
   '@microbit/makecode-embed@0.6.0':
     resolution: {integrity: sha512-5UnYZP4gFf1HX2EeM8JiZgtirW1N85EHSQHdtyIHTbD6FlJIN2owmC67g3ylK52Q/N1jEZso5lpLLoSIP9xkGg==}
@@ -594,19 +573,23 @@ packages:
       react: '>=17.0.2'
       react-dom: '>=17.0.2'
 
-  '@microbit/microbit-connection@1.0.0-beta.1':
-    resolution: {integrity: sha512-mD0UakRjwYgXHbQd2XOF55EX2dWWoNCr401zpLNDP9BBAoSe5egwh/lkOhy2/65SbQkk5YfmmeMPAa+pl04dEw==}
+  '@microbit/microbit-connection@https://codeload.github.com/calliope-edu/mini-connection/tar.gz/ba294ffdfa702fe342bf48b2dfad35c4c7b4620e#path:/packages/microbit-connection':
+    resolution: {path: /packages/microbit-connection, tarball: https://codeload.github.com/calliope-edu/mini-connection/tar.gz/ba294ffdfa702fe342bf48b2dfad35c4c7b4620e}
+    version: 1.0.3
     peerDependencies:
-      '@capacitor-community/bluetooth-le': ^7.3.0
-      '@capacitor/core': ^7.4.4
-      '@capacitor/filesystem': ^7.1.6
-      '@microbit/capacitor-community-nordic-dfu': v7.0.0-microbit.4
+      '@capacitor-community/bluetooth-le': ^8.0.0
+      '@capacitor/core': ^8.0.0
+      '@capacitor/filesystem': ^8.0.0
+      '@microbit/capacitor-community-nordic-dfu': ^8.0.0-microbit.3
 
   '@microbit/microbit-universal-hex@0.2.2':
     resolution: {integrity: sha512-qyFt8ATgxAyPkNz9Yado4HXEeCctwP/8L1/v2hFLeVUqw/HFqVqV4piJbqRMmyOefMcQ9OyVPhLXjtbKn9063Q==}
     engines: {node: '>=8.5', npm: '>=6.0', yarn: ^1.0}
     peerDependencies:
       tslib: '>=1.11.1'
+
+  '@microbit/microbit-universal-hex@0.3.1':
+    resolution: {integrity: sha512-Fxvm1ZtHLhPQ8OnnqU+DJykbvaFPGDB3R1+lk/6XEihITnurndWZfoycs4nm8pMsgwROn1yN2/pljcAI1e8YDA==}
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     resolution: {integrity: sha512-oTXEIha4SsuXdTA4Iyskj0kpdx2yVXdhd75c2v3xGrHFfVMsbhTPZU/nMPL4sWKo4pBHm3aucLaqGlF696dTyQ==}
@@ -1369,6 +1352,9 @@ packages:
 
   '@types/web-bluetooth@0.0.21':
     resolution: {integrity: sha512-oIQLCGWtcFZy2JW77j9k8nHzAOpqMHLQejDA48XXMWH6tjCQHz5RCFz1bzsmROyL6PUm+LLnUiI4BCn221inxA==}
+
+  '@types/web-bluetooth@0.0.22':
+    resolution: {integrity: sha512-4O7kU0Ut0irZvFyk3EvgDrzFYBQI80Puhkb65I7eV6WTZX4iOo5zoDrEfjDBRB7x5Stz31csoHO4hAjSiRTALw==}
 
   '@typescript-eslint/eslint-plugin@8.67.0':
     resolution: {integrity: sha512-Un7Heoyj65NREbKAyIrFxeM143NZpExWmy1Nep4DLeQOeLlTeumPjoNKnBrU5D5moWXbPJgRa5Uwcdu0faVNGQ==}
@@ -2881,9 +2867,14 @@ snapshots:
 
   '@blazediff/core@1.9.1': {}
 
-  '@calliope-edu/mini-connection-widget@https://codeload.github.com/calliope-edu/mini-connection-widget/tar.gz/554c7aab1f82cbf3b376ecaa0e6afb9b2bb1f1ef(1ccf469ac3ab2dae79982fc27befbaf0)':
+  '@calliope-edu/mini-connection-widget@https://codeload.github.com/calliope-edu/mini-connection-widget/tar.gz/66b7e4ba715cb3b2cb1bb827bc49c6c516bd571f(@calliope-edu/ui@https://codeload.github.com/calliope-edu/calliope-ui/tar.gz/cddc617f2d8d96e1fbb6890fac26601af9db2b6f(@internationalized/date@3.12.4)(@microbit/makecode-embed@0.6.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@6.2.4(svelte@5.56.9(@typescript-eslint/types@8.67.0))(vite@7.3.6(@types/node@22.20.1)(sass@1.102.0)))(svelte@5.56.9(@typescript-eslint/types@8.67.0))(typescript@5.9.3)(vite@7.3.6(@types/node@22.20.1)(sass@1.102.0)))(svelte@5.56.9(@typescript-eslint/types@8.67.0)))(@microbit/makecode-embed@0.6.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(svelte@5.56.9(@typescript-eslint/types@8.67.0))(tslib@2.8.1)':
     dependencies:
-      '@microbit/microbit-connection': 1.0.0-beta.1(patch_hash=93b1318c660131471ae96f5a74877b6216f54995c9d843f26aeb5ed231bb5da9)(@capacitor-community/bluetooth-le@7.3.2(@capacitor/core@7.6.8))(@capacitor/core@7.6.8)(@capacitor/filesystem@7.1.8(@capacitor/core@7.6.8))(@microbit/capacitor-community-nordic-dfu@7.0.0-microbit.4(@capacitor/core@7.6.8))(tslib@2.8.1)
+      '@capacitor-community/bluetooth-le': 8.4.0(@capacitor/core@8.7.1)
+      '@capacitor/core': 8.7.1
+      '@capacitor/filesystem': 8.1.6(@capacitor/core@8.7.1)
+      '@microbit/capacitor-community-nordic-dfu': 8.0.0-microbit.3(@capacitor/core@8.7.1)
+      '@microbit/microbit-connection': https://codeload.github.com/calliope-edu/mini-connection/tar.gz/ba294ffdfa702fe342bf48b2dfad35c4c7b4620e#path:/packages/microbit-connection(@capacitor-community/bluetooth-le@8.4.0(@capacitor/core@8.7.1))(@capacitor/core@8.7.1)(@capacitor/filesystem@8.1.6(@capacitor/core@8.7.1))(@microbit/capacitor-community-nordic-dfu@8.0.0-microbit.3(@capacitor/core@8.7.1))
+      '@microbit/microbit-universal-hex': 0.2.2(tslib@2.8.1)
       '@types/w3c-web-usb': 1.0.14
       '@types/web-bluetooth': 0.0.21
       nrf-intel-hex: 1.4.0
@@ -2891,6 +2882,8 @@ snapshots:
       '@calliope-edu/ui': https://codeload.github.com/calliope-edu/calliope-ui/tar.gz/cddc617f2d8d96e1fbb6890fac26601af9db2b6f(@internationalized/date@3.12.4)(@microbit/makecode-embed@0.6.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@6.2.4(svelte@5.56.9(@typescript-eslint/types@8.67.0))(vite@7.3.6(@types/node@22.20.1)(sass@1.102.0)))(svelte@5.56.9(@typescript-eslint/types@8.67.0))(typescript@5.9.3)(vite@7.3.6(@types/node@22.20.1)(sass@1.102.0)))(svelte@5.56.9(@typescript-eslint/types@8.67.0))
       '@microbit/makecode-embed': 0.6.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       svelte: 5.56.9(@typescript-eslint/types@8.67.0)
+    transitivePeerDependencies:
+      - tslib
 
   '@calliope-edu/ui@https://codeload.github.com/calliope-edu/calliope-ui/tar.gz/cddc617f2d8d96e1fbb6890fac26601af9db2b6f(@internationalized/date@3.12.4)(@microbit/makecode-embed@0.6.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@6.2.4(svelte@5.56.9(@typescript-eslint/types@8.67.0))(vite@7.3.6(@types/node@22.20.1)(sass@1.102.0)))(svelte@5.56.9(@typescript-eslint/types@8.67.0))(typescript@5.9.3)(vite@7.3.6(@types/node@22.20.1)(sass@1.102.0)))(svelte@5.56.9(@typescript-eslint/types@8.67.0))':
     dependencies:
@@ -2903,18 +2896,18 @@ snapshots:
       - '@internationalized/date'
       - '@sveltejs/kit'
 
-  '@capacitor-community/bluetooth-le@7.3.2(@capacitor/core@7.6.8)':
+  '@capacitor-community/bluetooth-le@8.4.0(@capacitor/core@8.7.1)':
     dependencies:
-      '@capacitor/core': 7.6.8
+      '@capacitor/core': 8.7.1
       '@types/web-bluetooth': 0.0.20
 
-  '@capacitor/core@7.6.8':
+  '@capacitor/core@8.7.1':
     dependencies:
       tslib: 2.8.1
 
-  '@capacitor/filesystem@7.1.8(@capacitor/core@7.6.8)':
+  '@capacitor/filesystem@8.1.6(@capacitor/core@8.7.1)':
     dependencies:
-      '@capacitor/core': 7.6.8
+      '@capacitor/core': 8.7.1
       '@capacitor/synapse': 1.0.4
 
   '@capacitor/synapse@1.0.4': {}
@@ -3223,9 +3216,9 @@ snapshots:
 
   '@mediapipe/pose@0.5.1675469404': {}
 
-  '@microbit/capacitor-community-nordic-dfu@7.0.0-microbit.4(@capacitor/core@7.6.8)':
+  '@microbit/capacitor-community-nordic-dfu@8.0.0-microbit.3(@capacitor/core@8.7.1)':
     dependencies:
-      '@capacitor/core': 7.6.8
+      '@capacitor/core': 8.7.1
 
   '@microbit/makecode-embed@0.6.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
     dependencies:
@@ -3233,22 +3226,22 @@ snapshots:
       react-dom: 19.2.8(react@19.2.8)
       tslib: 2.8.1
 
-  '@microbit/microbit-connection@1.0.0-beta.1(patch_hash=93b1318c660131471ae96f5a74877b6216f54995c9d843f26aeb5ed231bb5da9)(@capacitor-community/bluetooth-le@7.3.2(@capacitor/core@7.6.8))(@capacitor/core@7.6.8)(@capacitor/filesystem@7.1.8(@capacitor/core@7.6.8))(@microbit/capacitor-community-nordic-dfu@7.0.0-microbit.4(@capacitor/core@7.6.8))(tslib@2.8.1)':
+  '@microbit/microbit-connection@https://codeload.github.com/calliope-edu/mini-connection/tar.gz/ba294ffdfa702fe342bf48b2dfad35c4c7b4620e#path:/packages/microbit-connection(@capacitor-community/bluetooth-le@8.4.0(@capacitor/core@8.7.1))(@capacitor/core@8.7.1)(@capacitor/filesystem@8.1.6(@capacitor/core@8.7.1))(@microbit/capacitor-community-nordic-dfu@8.0.0-microbit.3(@capacitor/core@8.7.1))':
     dependencies:
-      '@capacitor-community/bluetooth-le': 7.3.2(@capacitor/core@7.6.8)
-      '@capacitor/core': 7.6.8
-      '@capacitor/filesystem': 7.1.8(@capacitor/core@7.6.8)
-      '@microbit/capacitor-community-nordic-dfu': 7.0.0-microbit.4(@capacitor/core@7.6.8)
-      '@microbit/microbit-universal-hex': 0.2.2(tslib@2.8.1)
+      '@capacitor-community/bluetooth-le': 8.4.0(@capacitor/core@8.7.1)
+      '@capacitor/core': 8.7.1
+      '@capacitor/filesystem': 8.1.6(@capacitor/core@8.7.1)
+      '@microbit/capacitor-community-nordic-dfu': 8.0.0-microbit.3(@capacitor/core@8.7.1)
+      '@microbit/microbit-universal-hex': 0.3.1
       '@types/w3c-web-usb': 1.0.14
-      '@types/web-bluetooth': 0.0.20
+      '@types/web-bluetooth': 0.0.22
       nrf-intel-hex: 1.4.0
-    transitivePeerDependencies:
-      - tslib
 
   '@microbit/microbit-universal-hex@0.2.2(tslib@2.8.1)':
     dependencies:
       tslib: 2.8.1
+
+  '@microbit/microbit-universal-hex@0.3.1': {}
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     optional: true
@@ -3896,6 +3889,8 @@ snapshots:
   '@types/web-bluetooth@0.0.20': {}
 
   '@types/web-bluetooth@0.0.21': {}
+
+  '@types/web-bluetooth@0.0.22': {}
 
   '@typescript-eslint/eslint-plugin@8.67.0(@typescript-eslint/parser@8.67.0(eslint@9.39.5)(typescript@5.9.3))(eslint@9.39.5)(typescript@5.9.3)':
     dependencies:

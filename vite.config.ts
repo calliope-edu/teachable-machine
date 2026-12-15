@@ -59,17 +59,17 @@ export default defineConfig(({ command }) => {
 		plugins: [wuchale(), sveltekit()],
 		resolve: {
 			// The widget checkout carries its own node_modules, so without this the
-			// linked copy would pull a second svelte / microbit-connection /
-			// nrf-intel-hex instance instead of sharing ours.
+			// linked copy would pull a second svelte / nrf-intel-hex instance
+			// instead of sharing ours.
 			// `@microbit/makecode-embed` is listed for resolution as much as dedupe:
 			// the linked widget source sits outside this tree and has no copy of it,
 			// so the MakeCode host's imports must resolve from our root.
-			dedupe: [
-				'svelte',
-				'@microbit/microbit-connection',
-				'nrf-intel-hex',
-				'@microbit/makecode-embed'
-			],
+			// `@microbit/microbit-connection` is deliberately not listed: it is the
+			// widget's own dependency (Calliope's fork, with the Capacitor packages
+			// it needs), this app has no copy of it and imports it nowhere, so the
+			// linked widget resolves it from its own node_modules and the pinned
+			// one from its place in the pnpm store, one instance either way.
+			dedupe: ['svelte', 'nrf-intel-hex', '@microbit/makecode-embed'],
 			// Typed as a record so both ternary branches share one shape; an
 			// inferred union of "two keys" and "no keys" doesn't satisfy
 			// AliasOptions.
