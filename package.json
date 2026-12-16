@@ -64,7 +64,7 @@
 		"wuchale": "^0.25.7"
 	},
 	"dependencies": {
-		"@calliope-edu/mini-connection-widget": "github:calliope-edu/mini-connection-widget#66b7e4ba715cb3b2cb1bb827bc49c6c516bd571f",
+		"@calliope-edu/mini-connection-widget": "github:calliope-edu/mini-connection-widget#4b5d902e10f0b3f284955f1c2c506c1316eb2c65",
 		"@calliope-edu/ui": "github:calliope-edu/calliope-ui#cddc617f2d8d96e1fbb6890fac26601af9db2b6f",
 		"@fontsource-variable/roboto": "^5.3.0",
 		"@fontsource-variable/roboto-condensed": "^5.3.0",
